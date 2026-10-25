@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "pooper-list",
+	"version": "${version}",
+	"name": "pooper list",
+	"description": "Poop all over the place!",
+	"authors": [
+		"HHSU!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/pooper-list/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.hhsu.pooperlist.PooperList"
+		],
+		"client": [
+			"com.hhsu.pooperlist.PooperListClient"
+		],
+		"fabric-datagen": [
+			"com.hhsu.pooperlist.PooperListDataGenerator"
+		]
+	},
+	"mixins": [
+		"pooper-list.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
